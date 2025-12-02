@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+
+<html lang="en">  
+<head>  
+<meta charset="UTF-8" />  
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />  
+<title>Happy Birthday My Love</title>  
+<style>  
+  body {  
+    margin: 0;  
+    padding: 0;  
+    font-family: 'Arial', sans-serif;  
+    background: linear-gradient(#ffd6e8, #ffeef7);  
+    text-align: center;  
+    color: #444;  
+  }  
+  .container {  
+    padding: 40px 20px;  
+  }  
+  h1 {  
+    font-size: 2.5rem;  
+    color: #ff5c8d;  
+  }  
+  p {  
+    font-size: 1.2rem;  
+    margin-top: 15px;  
+    line-height: 1.6;  
+  }  
+  .cloud {  
+    width: 160px;  
+    margin: 20px auto;  
+  }  
+  audio {  
+    margin-top: 25px;  
+  }  
+</style>  
+</head>  
+<body>  
+  <div class="container">  
+    <img class="cloud" src="https://i.imgur.com/UiQwU5V.png" alt="cute cloud" />  
+    <h1>Happy Birthday, My Love 🎉💗</h1>  
+    <p>  
+      Today is the day the world received the most beautiful soul — you.  
+      I am so grateful for every moment with you, every laugh, every smile,  
+      every little thing that makes you who you are.  
+    </p>  
+    <p>  
+      You deserve all the happiness, peace, and love this universe can offer.  
+      And I promise to give you all the love my heart can hold. 💕  
+    </p>  
+    <p>  
+      I love you more than words can ever explain, and I'm thankful for you  
+      every single day. Enjoy your day, my heart. 🌸  
+    </p>  <audio controls>  
+  <source src="YOUR-SONG-LINK.mp3" type="audio/mpeg">  
+  Your browser does not support the audio element.  
+</audio>
+
+  </div>  
+</body>  
+</html>  
